@@ -10,6 +10,7 @@ Peer-to-peer, end-to-end encrypted chat for the terminal, over QUIC.
 [![Release](https://img.shields.io/github/v/release/necromancer124/tarion?include_prereleases&sort=semver)](https://github.com/necromancer124/tarion/releases)
 [![Go](https://img.shields.io/github/go-mod/go-version/necromancer124/tarion)](go.mod)
 ![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Linux%20%7C%20macOS-informational)
+[![Discord](https://img.shields.io/badge/Discord-Necromancer%20Tools-5865F2?logo=discord&logoColor=white)](https://discord.gg/TmGy8BazWz)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 [Quick start](#quick-start) · [Tutorial](docs/tutorial.md) · [Features](#features) · [Commands](#commands) · [Security model](#security-model) · [Run a server](server/README.md) · [Local API](docs/local-api.md)
