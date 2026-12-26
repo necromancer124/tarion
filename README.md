@@ -11,6 +11,7 @@ Peer-to-peer, end-to-end encrypted chat for the terminal, over QUIC.
 [![Go](https://img.shields.io/github/go-mod/go-version/necromancer124/tarion)](go.mod)
 ![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Linux%20%7C%20macOS-informational)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/wGTPQTq8QD)
 
 [Quick start](#quick-start) · [Tutorial](docs/tutorial.md) · [Features](#features) · [Commands](#commands) · [Security model](#security-model) · [Run a server](server/README.md) · [Local API](docs/local-api.md)
 
